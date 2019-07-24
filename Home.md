@@ -1,17 +1,8 @@
-
+![APLA](https://user-images.githubusercontent.com/5757157/61759530-aa937180-ad96-11e9-96e5-45262d72c310.png)
 ## Bienvenido a la Wiki Fundación APLA !
 
-En esta página encontrará toda la información detallada sobre el desarrollo del sistema, favor de visitar el repositorio en donde encontrará documentos o artefactos necesarios para entender el funcionamiento del Sistema.
+Fundación APLA nace como una inciativa de un grupo de abogados que decidieron unirse para abordar la problemática jurídica y social que aqueja a los animales. Su labor se desarrolla a través de la interposición de querellas por delitos de maltrato animal, charlas de tenencia responsable y derechos animales, investigación y educación en general en torno a la temática.
 
-* El proyecto contempla un sitio de [[Sitio de información|https://fundacionapla.org/]].
+Si eres testigo de un delito que aqueja a los animales contacta a nuestro equipo a través de correo electrónico contacto@fundacionapla.cl o teléfono +569 761 492 61
 
-* Contiene un apartado con 
-
-* Ayuda como tutoriales de 
-
-* Cualquier duda, lo atenderá el Jefe de proyecto destinado al sistema [[Felipe Donoso|https://www.felipedonosotapia.com/#2]].
-
-* Saludos.
-
-
-
+Nuestro trabajo es completamente gratuito.
